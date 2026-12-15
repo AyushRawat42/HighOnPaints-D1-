@@ -1,0 +1,6 @@
+{
+  "name": "High on Paints",
+  "description": "Modern Indian hand-painted wearable art — custom sneakers, artisanal dupattas, linen apparel, bags, and accessories crafted by Gunakshi & team in New Delhi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
